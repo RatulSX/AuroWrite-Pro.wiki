@@ -1,0 +1,1 @@
+**AuraWrite Pro** is a mobile-first code editor and web IDE designed for building and testing web applications on mobile hardware. It provides a distraction-free environment for writing HTML, CSS, and JavaScript with a focus on production-grade previews.
